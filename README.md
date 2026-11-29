@@ -28,7 +28,7 @@
 
 **Outside my repos · selected**
 
-- ✓ merged → [wynter-yaxley/atrium-desktop #236](https://github.com/wynter-yaxley/atrium-desktop/pull/236) · fix(weather): classify sunrise events correctly
+- ✓ merged → [wynter-yaxley/atrium-desktop #240](https://github.com/wynter-yaxley/atrium-desktop/pull/240) · fix(stacks): account for tilted labels when fitting fan height
 - ✓ merged → [CGandGameEngineLearner/goldbach-proofs #2965](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/2965) · [goldbach/finite-rfc-third] Prove L-goldbach-finite-major-bmor-conditional-energy
 - ✓ merged → [cslib-community/cslib-frontier #8326](https://github.com/cslib-community/cslib-frontier/pull/8326) · feat(matrix): residual-corrected weak duality for bounded LPs
 - ✓ merged → [farion1231/cc-switch #9099](https://github.com/farion1231/cc-switch/pull/9099) · fix(apps): don't offer npm upgrade for OpenCode Desktop CLI
@@ -40,7 +40,7 @@
 - ✓ merged → [pandas-dev/pandas #66739](https://github.com/pandas-dev/pandas/pull/66739) · shared low-level Cython declarations
 - ✓ merged → [open-city-ai/haidian #61](https://github.com/open-city-ai/haidian/pull/61) · public AI infrastructure proposal
 
-<sub>↻ refreshed 29 Nov 2026 · 11:20 SGT · via GitHub Actions</sub>
+<sub>↻ refreshed 29 Nov 2026 · 20:14 SGT · via GitHub Actions</sub>
 <!-- profile-live:end -->
 
 ---
