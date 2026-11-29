@@ -53,8 +53,8 @@
       "number": 2920,
       "title": "[goldbach/farey-inverse-sieve] Prove L-goldbach-farey-full-sieve-remainder",
       "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/2920",
-      "status": "open",
-      "updated_at": "2026-11-27T00:38:22Z"
+      "status": "closed",
+      "updated_at": "2026-11-29T02:51:40Z"
     },
     {
       "repo": "CGandGameEngineLearner/goldbach-proofs",
@@ -403,5 +403,5 @@
       "updated_at": "2026-08-07T16:24:08Z"
     }
   ],
-  "updated_at": "2026-11-29T06:45:27.066261+08:00"
+  "updated_at": "2026-11-29T11:20:55.577970+08:00"
 }
