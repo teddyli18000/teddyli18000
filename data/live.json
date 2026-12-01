@@ -246,7 +246,7 @@
       "title": "fix(linux): skip udev reload without control socket",
       "url": "https://github.com/AprilNEA/OpenLogi/pull/861",
       "status": "open",
-      "updated_at": "2026-09-21T11:38:26Z"
+      "updated_at": "2026-11-30T13:08:45Z"
     },
     {
       "repo": "omdsh-dev/DSH-better-sidebar",
@@ -403,5 +403,5 @@
       "updated_at": "2026-08-07T16:24:08Z"
     }
   ],
-  "updated_at": "2026-11-30T19:52:29.409114+08:00"
+  "updated_at": "2026-12-01T08:28:09.462345+08:00"
 }
