@@ -86,7 +86,7 @@
       "title": "Prove L-goldbach-exception-shift-union",
       "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/135",
       "status": "merged",
-      "updated_at": "2026-11-26T17:11:21Z"
+      "updated_at": "2026-12-12T15:39:32Z"
     },
     {
       "repo": "CGandGameEngineLearner/goldbach-proofs",
@@ -94,7 +94,7 @@
       "title": "Prove L-goldbach-exception-fourth-moment",
       "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/130",
       "status": "merged",
-      "updated_at": "2026-11-26T17:09:24Z"
+      "updated_at": "2026-12-12T15:38:17Z"
     },
     {
       "repo": "CGandGameEngineLearner/goldbach-proofs",
@@ -102,7 +102,7 @@
       "title": "Prove L-goldbach-conv-mass-prefix",
       "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/115",
       "status": "merged",
-      "updated_at": "2026-11-26T17:06:22Z"
+      "updated_at": "2026-12-12T15:23:52Z"
     },
     {
       "repo": "CGandGameEngineLearner/goldbach-proofs",
@@ -110,7 +110,7 @@
       "title": "Prove L-goldbach-ap-nonunit-prime",
       "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/111",
       "status": "merged",
-      "updated_at": "2026-11-26T17:07:19Z"
+      "updated_at": "2026-12-12T15:36:18Z"
     },
     {
       "repo": "RyanZhangNTU/codex-pacer",
@@ -315,20 +315,20 @@
   ],
   "selected_external": [
     {
+      "repo": "CGandGameEngineLearner/goldbach-proofs",
+      "number": 135,
+      "title": "Prove L-goldbach-exception-shift-union",
+      "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/135",
+      "status": "merged",
+      "updated_at": "2026-12-12T15:39:32Z"
+    },
+    {
       "repo": "wynter-yaxley/atrium-desktop",
       "number": 240,
       "title": "fix(stacks): account for tilted labels when fitting fan height",
       "url": "https://github.com/wynter-yaxley/atrium-desktop/pull/240",
       "status": "merged",
       "updated_at": "2026-11-29T03:39:32Z"
-    },
-    {
-      "repo": "CGandGameEngineLearner/goldbach-proofs",
-      "number": 2965,
-      "title": "[goldbach/finite-rfc-third] Prove L-goldbach-finite-major-bmor-conditional-energy",
-      "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/2965",
-      "status": "merged",
-      "updated_at": "2026-11-27T01:34:32Z"
     },
     {
       "repo": "cslib-community/cslib-frontier",
@@ -403,5 +403,5 @@
       "updated_at": "2026-08-07T16:24:08Z"
     }
   ],
-  "updated_at": "2026-12-12T19:14:34.727988+08:00"
+  "updated_at": "2026-12-13T11:01:58.059255+08:00"
 }
