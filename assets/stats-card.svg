@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">GitHub activity, PR merge rate: 73%</title>
-        <desc id="descId">Total Commits: 2560, Total PRs: 244, Total PRs Merged: 177, Total Contributions: 1.55k, PR merge rate: 73%</desc>
+        <desc id="descId">Total Commits: 2560, Total PRs: 244, Total PRs Merged: 177, Total Contributions: 1.54k, PR merge rate: 73%</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -215,7 +215,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >1.55k</text>
+      >1.54k</text>
     </g>
   </g>
     </svg>
